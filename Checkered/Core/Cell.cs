@@ -13,8 +13,6 @@
  * along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-using System.Drawing;
-
 namespace Checkered.Core {
 
     public class Cell {
@@ -32,33 +30,33 @@ namespace Checkered.Core {
         ///////////////////////////////////////////////////////////////////////////////////////////////
         // Fields [nouns, noun phrases]
 
-        PointF[] _point_array;
+        Point[] _point_array;
 
         int _col_idx, _row_idx;
 
         ///////////////////////////////////////////////////////////////////////////////////////////////
         // Constructor
 
-        Cell(int col_idx, int row_idx, PointF origin) {
-            _point_array = new PointF[5];
+        Cell(int col_idx, int row_idx, Point origin) {
+            _point_array = new Point[5];
             _col_idx = col_idx; _row_idx = row_idx; _point_array[LEFT_TOP] = _point_array[END_POINT] = origin;
         }
 
-        public static Cell NewCell(int col_idx, int row_idx, PointF left_top_point) {
+        public static Cell NewCell(int col_idx, int row_idx, Point left_top_point) {
             return new(col_idx, row_idx, left_top_point);
         }
 
         ///////////////////////////////////////////////////////////////////////////////////////////////
         // Properties [noun, noun phrase, adjective] 
 
-        public PointF LeftTopPoint { get => _point_array[LEFT_TOP]; }
+        public Point LeftTopPoint { get => _point_array[LEFT_TOP]; }
 
-        public PointF RightTopPoint { set => _point_array[RIGHT_TOP] = value; }
+        public Point RightTopPoint { set => _point_array[RIGHT_TOP] = value; }
 
-        public PointF LeftBottomPoint { set => _point_array[LEFT_BOTTOM] = value; }
+        public Point LeftBottomPoint { set => _point_array[LEFT_BOTTOM] = value; }
 
-        public PointF RightBottomPoint { set => _point_array[RIGHT_BOTTOM] = value; }
+        public Point RightBottomPoint { set => _point_array[RIGHT_BOTTOM] = value; }
 
-        public PointF[] AllPoint { get => _point_array; }
+        public Point[] AllPoint { get => _point_array; }
     }
 }

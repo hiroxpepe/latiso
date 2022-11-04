@@ -13,7 +13,7 @@
  * along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-using System.Drawing;
+using Checkered.Core;
 
 namespace Checkered {
     /// <summary>
@@ -21,17 +21,17 @@ namespace Checkered {
     /// </summary>
     /// <author>h.adachi (STUDIO MeowToon)</author>
     public interface ITool {
-        public void Draw(PointF[] points);
+        public void Draw(Point[] points);
 
-        public void Draw(PointF[] points, Color color);
+        public void Draw(Point[] points, Color color);
 
-        public void Fill(PointF[] points);
+        public void Fill(Point[] points);
 
-        public void Fill(PointF[] points, Color color);
+        public void Fill(Point[] points, Color color);
 
-        public void Fill(PointF[] points, Color color, int idx);
+        public void Fill(Point[] points, Color color, int idx);
 
-        public void Fill(PointF[] points, Color color, int idx, bool debug);
+        public void Fill(Point[] points, Color color, int idx, bool debug);
 
         public void Write();
     }
