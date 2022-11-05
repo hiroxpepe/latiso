@@ -13,9 +13,7 @@
  * along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-using Checkered.Core;
-
-namespace Checkered {
+namespace Checkered.Core {
     /// <summary>
     /// interface of Tool.
     /// </summary>
@@ -29,9 +27,13 @@ namespace Checkered {
 
         public void Fill(Point[] points, Color color);
 
-        public void Fill(Point[] points, Color color, int idx);
+        public void Fill(Point[] points, Color color, int img_idx);
 
-        public void Fill(Point[] points, Color color, int idx, bool debug);
+        public void Fill(Point[] points, Color color, int img_idx, int cell_idx);
+
+        public void Fill(Point[] points, Color color, int img_idx, int cell_idx, bool debug);
+
+        public void Overlap();
 
         public void Write();
     }
