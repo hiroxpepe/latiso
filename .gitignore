@@ -354,3 +354,14 @@ MigrationBackup/
 
 # Data
 data
+
+# The tests of the family are in a folder with ~ at the end of the name
+!Tests~/
+
+# Local feed and results of the tests
+Tests~/ConventionTests/nuget.config
+Tests~/ConventionTests/TestResults/
+
+# OS noise
+.DS_Store
+desktop.ini

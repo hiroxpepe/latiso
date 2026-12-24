@@ -1,0 +1,142 @@
+# Technical Terms
+
+> The one place where the technical terms are given their sense.
+> The writing standard turns off the simple-word rule only for words in this
+> list. If a term is not here, do not use it in a document — add it here first.
+> The sense of each term is given in simple words, so a reader whose first
+> language is not English, and an agent too, can take it in.
+
+Each entry has a short sense, and where it helps, a note on how the term is
+used in real work. This list is tuned to this repository: it keeps the terms
+that any repository needs, and adds the terms of making characters.
+
+---
+
+## Version control (Git)
+
+**repository** — The place where all the files of a project are kept, together
+with the full record of their changes over time. Often said in the short form
+"repo".
+
+**commit** — To put a set of changes into the record of the repository, as one
+step with a note on what changed. Also the name of that one saved step.
+
+**push** — To send the commits made on your own machine up to the shared
+repository, so others (and agents) get them too.
+
+**pull** — To get the newest commits from the shared repository down to your
+own machine.
+
+**branch** — A line of commits that goes its own way, apart from the main line,
+so work can go on without touching the main line. The main line is often named
+`master` or `main`.
+
+**PAT** — Short for "personal access token". A secret key that lets a tool act
+on a repository in your name, without a password each time.
+*In use: keep it out of the repository; never commit it.*
+
+---
+
+## Language models and agents
+
+**LLM** — Short for "large language model". A model that takes in words and
+gives back words. It is not sure or fixed: the same input may give a different
+output. For this reason its work is kept to judgment, not to sure steps.
+
+**agent** — An LLM set up to do work on its own: it reads, it makes a choice,
+it takes an act (such as running a tool), and it goes on by steps toward an
+end.
+
+**prompt** — The words given to an LLM to set it to work.
+
+---
+
+## Programs and interfaces
+
+**API** — Short for "application programming interface". A fixed way for one
+program to ask another program to do something or give data.
+
+**JSON** — A plain-text way to write down data as names and values. This tool
+turns a scene into JSON, and JSON back into a scene.
+
+**Unity** — A program for making games in 3D. This tool is an add-on that runs
+inside its editor.
+
+**C#** — The language this tool is written in.
+
+---
+
+## Characters
+
+**scene** — The set of all the things placed in one level of a game. Unity
+keeps a level as a scene.
+
+**prefab** — A ready-made thing kept as a template. A character is kept as a
+prefab, and copies of it are placed in a scene.
+
+**import** — To read a file and make from it what the program works with.
+
+**export** — To write out what the program holds as a file.
+
+**Blender** — The program in which the 3D models and the motions are made.
+
+**FBX** — A kind of file that holds a 3D model, its bones and its motions. It
+goes from Blender to Unity.
+
+**mock** — A stand-in object used in a test in place of a real one, so the test
+can drive the code under known, made-up conditions.
+
+**node** — A single point in a graph or tree, joined to others by edges.
+
+**region** — A named area of a larger space, marked off for its own handling.
+
+**master** — The one person this tool is built for and works with.
+
+**task** — One piece of work, with its own id, on a `TASKLIST.md`.
+
+**TDD** — Short for "test-driven development": write a failing test
+first, then write the code that makes it pass.
+
+**Schema** — A document that says exactly what fields a JSON file
+must have, and what type each one is.
+
+**Inspector** — The Unity Editor's own panel that shows a
+GameObject's own parts and their own set values.
+
+**Console** — The Unity Editor's own panel that shows a log, a
+warning, or an error while a program runs.
+
+**Newtonsoft** — The name of the .NET library used to read and write
+JSON in this project.
+
+**GameObject** — Unity's own base name for a thing put in a scene.
+
+## How to keep this list
+
++ One term, one sense. Give the sense in one place only — here.
++ Keep the sense in simple words, by the writing standard.
++ Add a term **before** it is first used in any document.
++ When a term is no longer used anywhere, it may be taken out.
+
+**byte / bytes** — A small block of computer memory, eight bits wide. A MIDI
+message is written as a short run of eight-bit values.
+
+**garbage collector** — The part of a managed language that clears out heap
+memory no longer in use, on its own, with no word from the program itself.
+
+**heap** — The part of computer memory a program asks for, and gives back,
+while it runs. A managed language's own "garbage collector" clears out heap
+memory no longer in use.
+
+**tick / ticks** — One small step forward, in time. A clock or a sequencer moves
+forward, one tick at a time.
+
+**generational** — A way a garbage collector may sort held room by how new
+it is, so it can sweep the newest, most short-lived room first, and fast.
+
+**closure** — A method, built on the spot, that reads a value held outside
+itself — the value it reads is held, together with the method, as one,
+single, new object.
+
+**sequencer** — A program that reads a song's own score, and sends out a
+note, at the right moment, to make music.
