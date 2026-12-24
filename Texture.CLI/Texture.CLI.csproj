@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>checkered</AssemblyName>
+    <RootNamespace>Texture</RootNamespace>
+    <LangVersion>9</LangVersion>
+    <Nullable>enable</Nullable>
+    <Company>STUDIO MeowToon</Company>
+    <Authors>Hiroyuki Adachi</Authors>
+  </PropertyGroup>
+
+  <!-- The heart of the tool is used as it is. Nothing in it is changed. -->
+  <ItemGroup>
+    <Compile Include="../Texture/Common.cs" Link="Shared/Common.cs" />
+    <Compile Include="../Texture/Enums.cs" Link="Shared/Enums.cs" />
+    <Compile Include="../Texture/Core/*.cs" LinkBase="Shared/Core" />
+    <Compile Include="../Texture/Draw/*.cs" LinkBase="Shared/Draw" />
+    <Compile Include="../Texture.Draw/System/Drawing/HSVColor.cs" Link="Shared/HSVColor.cs" />
+  </ItemGroup>
+
+</Project>
