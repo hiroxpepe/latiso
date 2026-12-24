@@ -1,5 +1,5 @@
 // Copyright (c) STUDIO MeowToon. All rights reserved.
-// Licensed under the GPL v2.0 license. See LICENSE text in the project root for license information.
+// Licensed under the MIT License. See LICENSE in the project root for license information.
 #nullable enable
 using System.IO;
 using Microsoft.CodeAnalysis;
@@ -807,7 +807,7 @@ namespace Checkered.Tests.Convention {
             string at(int i) => i < lines.Length ? lines[i] : "";
 
             const string copyright = "// Copyright (c) STUDIO MeowToon. All rights reserved.";
-            const string license = "// Licensed under the GPL v2.0 license. See LICENSE text in the project root for license information.";
+            const string license = "// Licensed under the MIT License. See LICENSE in the project root for license information.";
 
             if (at(0) != copyright)
                 found.Add($"{label}:1: header line 1 must be the copyright notice");

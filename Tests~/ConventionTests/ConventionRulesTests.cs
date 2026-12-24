@@ -1,5 +1,5 @@
 // Copyright (c) STUDIO MeowToon. All rights reserved.
-// Licensed under the GPL v2.0 license. See LICENSE text in the project root for license information.
+// Licensed under the MIT License. See LICENSE in the project root for license information.
 #nullable enable
 using NUnit.Framework;
 using System.Linq;
@@ -23,7 +23,7 @@ namespace Checkered.Tests.Convention {
         public void Catches_MissingNullableInHeader()
         {
             var code = "// Copyright (c) STUDIO MeowToon. All rights reserved.\n"
-                + "// Licensed under the GPL v2.0 license. See LICENSE text in the project root for license information.\n"
+                + "// Licensed under the MIT License. See LICENSE in the project root for license information.\n"
                 + "\n"
                 + "using System;\n";
             var found = ConventionRules.find_header_violations(code, "mock.cs");
@@ -34,7 +34,7 @@ namespace Checkered.Tests.Convention {
         public void Passes_TheStandardHeader()
         {
             var code = "// Copyright (c) STUDIO MeowToon. All rights reserved.\n"
-                + "// Licensed under the GPL v2.0 license. See LICENSE text in the project root for license information.\n"
+                + "// Licensed under the MIT License. See LICENSE in the project root for license information.\n"
                 + "\n"
                 + "#nullable enable\n"
                 + "\n"

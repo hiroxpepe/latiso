@@ -7,7 +7,7 @@
 ![.NET](https://img.shields.io/badge/.NET-8-blue)
 ![Phase](https://img.shields.io/badge/Phase-1-blue)
 ![Version](https://img.shields.io/badge/version-v0.1.0-orange)
-[![License](https://img.shields.io/badge/license-GPL%20v2-green.svg)](LICENSE)
+[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
 ![The window of the tool](http://i.imgur.com/DsJxSME.png)
 
@@ -93,6 +93,6 @@ State on 2026-12-24.
 
 ## License
 
-`Checkered` is open source, under the
-[General Public License, version 2.0](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html).
-The full text is in [LICENSE](LICENSE).
+`Checkered` is open source, under the MIT License. The full text is in
+[LICENSE](LICENSE). Version 0.1.0 and all before it went out under the General
+Public License, version 2.0.
