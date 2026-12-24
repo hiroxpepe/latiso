@@ -9,7 +9,7 @@ using Microsoft.CodeAnalysis;
 using Microsoft.CodeAnalysis.CSharp;
 using Microsoft.CodeAnalysis.CSharp.Syntax;
 
-namespace Checkered.Tests.Convention {
+namespace Latiso.Tests.Convention {
     /// <summary>
     /// Verifies the rules themselves against mock code. Without this, a green
     /// convention run only proves the scan ran, not that it can catch anything.

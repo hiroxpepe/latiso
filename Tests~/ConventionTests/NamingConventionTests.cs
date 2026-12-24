@@ -7,7 +7,7 @@ using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 
-namespace Checkered.Tests.Convention {
+namespace Latiso.Tests.Convention {
     /// <summary>
     /// Applies the naming rules to the real sources. The rules live in ConventionRules
     /// and are verified against mock code in ConventionRulesTests.

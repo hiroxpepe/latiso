@@ -9,9 +9,9 @@ using System.IO;
 using System.Linq;
 using NUnit.Framework;
 
-namespace Checkered.Tests.Convention {
+namespace Latiso.Tests.Convention {
     /// <summary>
-    /// Roslyn gate: calls to our own types (Checkered.*) must pass arguments by
+    /// Roslyn gate: calls to our own types (Latiso.*) must pass arguments by
     /// name, even a single argument. External APIs (.NET BCL, third-party
     /// libraries, NUnit) are exempt — we don't control their parameter names.
     /// This enforces call-site readability project-wide.
@@ -30,7 +30,7 @@ namespace Checkered.Tests.Convention {
         {
             if (s == null) return false;
             var asm = s.ContainingAssembly?.Name;
-            return asm == null || asm.StartsWith("Checkered") || s.Locations.Any(l => l.IsInSource);
+            return asm == null || asm.StartsWith("Latiso") || s.Locations.Any(l => l.IsInSource);
         }
 
         // does this argument map onto a params parameter (variadic tail)? then it's exempt.
@@ -51,7 +51,7 @@ namespace Checkered.Tests.Convention {
             var refs = Directory.GetFiles(System.Runtime.InteropServices.RuntimeEnvironment.GetRuntimeDirectory(), "*.dll")
                 .Where(d => { try { MetadataReference.CreateFromFile(d); return true; } catch { return false; } })
                 .Select(d => (MetadataReference)MetadataReference.CreateFromFile(d));
-            var comp = CSharpCompilation.Create("Checkered.Scan", trees.Values, refs,
+            var comp = CSharpCompilation.Create("Latiso.Scan", trees.Values, refs,
                 new CSharpCompilationOptions(OutputKind.DynamicallyLinkedLibrary, allowUnsafe: true));
 
             var violations = new List<string>();

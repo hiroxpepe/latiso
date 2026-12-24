@@ -7,7 +7,7 @@ using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 
-namespace Checkered.Tests.Convention {
+namespace Latiso.Tests.Convention {
     /// <summary>
     /// Applies the section-header rule to the real sources. The rule lives in
     /// ConventionRules and is verified against mock code in ConventionRulesTests.

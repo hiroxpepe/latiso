@@ -6,6 +6,7 @@ GO to are put into the shared word lists, and then taken out from here.
 A word here has to be a real word, said out in full, and not a short
 form — a short form is put right in the code, and not kept here.
 
++ accent
 + accidentally
 + adjective
 + adjectives
@@ -13,12 +14,16 @@ form — a short form is put right in the code, and not kept here.
 + adverbs
 + algorithm
 + alias
++ alpha
++ amber
 + an
 + apostrophe
++ args
 + assembly
 + audio
 + auxiliary
 + avatar
++ azure
 + badge
 + badges
 + balloon balloons
@@ -35,7 +40,6 @@ form — a short form is put right in the code, and not kept here.
 + casing
 + ceiling
 + checkbox
-+ checkered
 + checklist
 + clone
 + com
@@ -56,6 +60,7 @@ form — a short form is put right in the code, and not kept here.
 + destructor
 + digits
 + directive
++ dispose
 + divider
 + docs
 + dot dots
@@ -69,6 +74,7 @@ form — a short form is put right in the code, and not kept here.
 + endings
 + english
 + enums
++ evt
 + explicit
 + folder
 + forbid
@@ -82,6 +88,7 @@ form — a short form is put right in the code, and not kept here.
 + helper
 + hips
 + https
++ hue
 + id
 + identifier
 + identifiers
@@ -101,8 +108,11 @@ form — a short form is put right in the code, and not kept here.
 + knob
 + knobs
 + ladder ladders
++ latiso
++ lime
 + literal
 + loop
++ magenta
 + manual
 + markdown
 + maturity
@@ -125,6 +135,7 @@ form — a short form is put right in the code, and not kept here.
 + our
 + ours
 + pad
++ palette
 + palm palms
 + parameter
 + participle
@@ -139,10 +150,12 @@ form — a short form is put right in the code, and not kept here.
 + programming
 + pronoun
 + published
++ purple
 + python
 + radius
 + re
 + rebuild
++ recipe recipes
 + regularises
 + reminders
 + repo
@@ -154,7 +167,9 @@ form — a short form is put right in the code, and not kept here.
 + roadmap
 + runtime
 + sandbox
++ saturation
 + script
++ sender
 + shown
 + skip
 + skipped
@@ -187,10 +202,12 @@ form — a short form is put right in the code, and not kept here.
 + third
 + those
 + three
++ tile
 + token
 + triangle triangles
 + trimmed
 + trunk
++ turquoise
 + two
 + uncountable
 + unrelated

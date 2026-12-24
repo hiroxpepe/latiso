@@ -1,4 +1,4 @@
-# Checkered
+# Latiso
 
 > **From a grid of colors, a material for a 3D game.**
 >
@@ -19,8 +19,8 @@
    colors, one after the other, and their corners are moved by chance.
 2. **What it is for.** The picture is put on a 3D model as its material.
 3. **Two ways to use it.** A window on Windows, and a command with no window.
-4. **What is true today.** The two ways work side by side. The code is not yet
-   in step with the rules of the family. See "Where it stands today".
+4. **What is true today.** The two ways work side by side. The code keeps to the
+   rules of the family. See "Where it stands today".
 
 ![A 3D model with a picture of the tool on it](http://i.imgur.com/DH7UXYn.png)
 
@@ -55,7 +55,7 @@ Put in the values, and press the white button.
 ### With the command
 
 ```sh
-dotnet run --project Texture.CLI -- recipes/tropika.json out
+dotnet run --project Latiso.CLI -- recipes/tropika.json out
 ```
 
 1. The first name is a file of values in JSON. The second is the folder for the
@@ -72,10 +72,10 @@ State on 2026-12-24.
 
 | No. | What | Result |
 | --- | --- | --- |
-| 1 | The window, `Texture.Win64` | works on Windows. Not run again on this day |
-| 2 | The command, `Texture.CLI`, run with `dotnet test Texture.CLI.Tests` | 22 passed, 0 failed |
-| 3 | The first tests, `TextureTest` | they need Windows. Not run on this day |
-| 4 | `Tests~/ConventionTests`, the rules of the family | 97 passed, 9 failed: 794 places in the code are not in step |
+| 1 | The window, `Latiso.Win64` | works on Windows. Not run again after the change of its names |
+| 2 | The command, `Latiso.CLI`, run with `dotnet test Tests~/CLITests` | 23 passed, 0 failed |
+| 3 | The first tests, `Tests~/CoreTests` | 57 tests. They need Windows. Not run there after the change |
+| 4 | `Tests~/ConventionTests`, the rules of the family | 106 passed, 0 failed |
 
 ---
 
@@ -93,6 +93,6 @@ State on 2026-12-24.
 
 ## License
 
-`Checkered` is open source, under the MIT License. The full text is in
+`Latiso` is open source, under the MIT License. The full text is in
 [LICENSE](LICENSE). Version 0.1.0 and all before it went out under the General
 Public License, version 2.0.

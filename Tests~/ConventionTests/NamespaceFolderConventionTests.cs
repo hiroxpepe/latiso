@@ -8,14 +8,14 @@ using System.Linq;
 using System.Text.RegularExpressions;
 using NUnit.Framework;
 
-namespace Checkered.Tests.Convention {
+namespace Latiso.Tests.Convention {
     /// <summary>
     /// Verifies that every source file's declared namespace matches its physical
     /// folder, under this repo's source-root convention.
     ///
-    /// Convention (root ns = "Texture"):
-    ///   ConventionScan.TARGET_DIRS[0]/&lt;A&gt;/&lt;B&gt;/Foo.cs  ->  namespace Texture.&lt;A&gt;.&lt;B&gt;
-    ///   - files directly in the source root map to "Texture" itself.
+    /// Convention (root ns = "Latiso"):
+    ///   ConventionScan.TARGET_DIRS[0]/&lt;A&gt;/&lt;B&gt;/Foo.cs  ->  namespace Latiso.&lt;A&gt;.&lt;B&gt;
+    ///   - files directly in the source root map to "Latiso" itself.
     ///   - COLLAPSE_FOLDERS: any folder at/under one of these collapses to that
     ///     folder's namespace, ignoring deeper sub-folders.
     ///
@@ -33,7 +33,7 @@ namespace Checkered.Tests.Convention {
         sealed record ConventionRule(string RootDir, string RootNamespace, string[] CollapseFolders);
 
         static readonly ConventionRule ScriptsRule =
-            new(ConventionScan.TARGET_DIRS[0], "Texture", new string[] {  });
+            new(ConventionScan.TARGET_DIRS[0], "Latiso", new string[] {  });
 
         // ── map a folder (relative to root) to the namespace it must declare ──
         static string expected_namespace(string rel_dir, ConventionRule rule)

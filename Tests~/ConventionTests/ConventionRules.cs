@@ -10,7 +10,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text.RegularExpressions;
 
-namespace Checkered.Tests.Convention {
+namespace Latiso.Tests.Convention {
     /// <summary>
     /// The rules themselves. Pure: takes a source string, returns violation strings.
     /// No filesystem, no paths, no compilation. That is what makes them testable with

@@ -9,7 +9,7 @@ using System.IO;
 using System.Linq;
 using NUnit.Framework;
 
-namespace Checkered.Tests.Convention {
+namespace Latiso.Tests.Convention {
     /// <summary>
     /// Gate: no duplicate using directives in a file (compilation-unit or namespace
     /// scope). A duplicate using is a CS0105 warning and pure noise, so this locks

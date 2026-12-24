@@ -4,7 +4,7 @@
 using System.Collections.Generic;
 using System.IO;
 
-namespace Checkered.Tests.Convention {
+namespace Latiso.Tests.Convention {
     /// <summary>
     /// Locates the sources to police. This is the only file that knows about paths;
     /// the rules in ConventionRules are pure and path free.
@@ -14,7 +14,7 @@ namespace Checkered.Tests.Convention {
     static class ConventionScan
     {
         internal static readonly string[] TARGET_DIRS = {
-            "Texture", "Texture.CLI", "Texture.Draw", "Texture.Win64",
+            "Latiso", "Latiso.CLI", "Latiso.Draw", "Latiso.Win64",
         };
 
         // Resolve a directory by walking up from the test binary location.

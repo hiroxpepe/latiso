@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>latiso</AssemblyName>
+    <RootNamespace>Latiso</RootNamespace>
+    <LangVersion>9</LangVersion>
+    <Nullable>enable</Nullable>
+    <Company>STUDIO MeowToon</Company>
+    <Authors>Hiroyuki Adachi</Authors>
+  </PropertyGroup>
+
+  <!-- The heart of the tool is used as it is. Nothing in it is changed. -->
+  <ItemGroup>
+    <Compile Include="../Latiso/Common.cs" Link="Shared/Common.cs" />
+    <Compile Include="../Latiso/Enums.cs" Link="Shared/Enums.cs" />
+    <Compile Include="../Latiso/Core/*.cs" LinkBase="Shared/Core" />
+    <Compile Include="../Latiso/Draw/*.cs" LinkBase="Shared/Draw" />
+    <Compile Include="../Latiso.Draw/System/Drawing/HSVColor.cs" Link="Shared/HSVColor.cs" />
+  </ItemGroup>
+
+</Project>
